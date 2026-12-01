@@ -1,0 +1,14 @@
+{
+    "name": "TicketExporter",
+    "alias": "ticketexporter",
+    "description": "Export tickets and full email threads filtered by mailbox and user.",
+    "version": "1.0.0",
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\TicketExporter\\Providers\\TicketExporterServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

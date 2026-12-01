@@ -1,0 +1,14 @@
+{
+    "name": "custom/ticketexporter",
+    "description": "FreeScout Custom Ticket & Email Exporter",
+    "authors": [
+        {
+            "name": "FlapyShabeer"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\TicketExporter\\": ""
+        }
+    }
+}
